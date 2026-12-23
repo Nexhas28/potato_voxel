@@ -1,4 +1,24 @@
-# PotatoVoxel
+# PotatoVoxel (End of Life use Papermon)
+
+> [!IMPORTANT]
+> **PotatoVoxel has reached end of life. Use [Papermon](https://github.com/Nexhas28/papermon) instead.**
+>
+> PotatoVoxel no longer gets updates or bug fixes.
+
+[![Papermon, an HD-2D field renderer for Gen1Recomp](https://raw.githubusercontent.com/Nexhas28/papermon/main/docs/images/trailer.jpg)](https://github.com/Nexhas28/papermon)
+
+**[Download Papermon](https://github.com/Nexhas28/papermon/releases/latest)** · [See screenshots](https://github.com/Nexhas28/papermon#screenshots) · [Read the guide](https://github.com/Nexhas28/papermon/blob/main/docs/Papermon%20Guide.md)
+
+Papermon is an HD-2D field renderer for Gen1Recomp, with connected 3D streets,
+furnished interiors, animated water, shadows and depth of field.
+
+| Your game | What to use |
+| --- | --- |
+| FireRed or LeafGreen | [Papermon](https://github.com/Nexhas28/papermon) |
+| Crystal | [Papermon](https://github.com/Nexhas28/papermon) has a small preview covering the upstairs bedroom in New Bark Town and Route 29 |
+| Red, Blue, Yellow, Gold or Silver | Papermon doesn't support these games. The [last PotatoVoxel release](https://github.com/Nexhas28/potato_voxel/releases/latest) is still available, but it won't be updated |
+
+## About PotatoVoxel
 
 PotatoVoxel turns the Pokémon Gen 1 overworld into a 3D voxel diorama while
 keeping the game playable on handhelds, phones, and lower-powered computers.
@@ -142,20 +162,18 @@ but the initial build is still more work than loading an already prepared map.
 ### The cache is stuck or reports errors. What should I do?
 
 First check that no other voxel mod is enabled. Then use **WIPE CACHE**, restart
-the game, and run **PREBUILD CACHE** again. If it still fails, report it with
-the information in the issue section below.
+the game, and run **PREBUILD CACHE** again.
 
 ### Trees or grey bollards look like chunky voxels. Is that expected?
 
 No. Make sure you are running the current release, disable other voxel mods,
-wipe the cache, and rebuild it. If the problem remains, include a screenshot
-and the newest error-log block in a bug report.
+wipe the cache, and rebuild it.
 
 ### Why do I still see a short hitch when moving to a new map?
 
 The cache reduces the expensive work but cannot remove device or driver limits
-entirely. Confirm the cache is **READY**, try **MEDIUM**, **LOW**, or **POTATO**,
-and report repeatable transition stutters with your device details and log.
+entirely. Confirm the cache is **READY**, then try **MEDIUM**, **LOW**, or
+**POTATO**.
 
 ### Can I use PotatoVoxel with another voxel mod for Stadium sprites?
 
@@ -163,28 +181,10 @@ No. Voxel forks replace the same overworld systems and are not designed to run
 together. Choose one voxel mod for a test session; mixing them can make it
 look as though one mod's settings or models are missing.
 
-## Reporting a problem
+## Support
 
-Please use the [GitHub bug report form](https://github.com/ShaneMcGovernIE/potato_voxel/issues/new/choose)
-for crashes, failed cache builds, visual problems, and performance issues.
-The form is much easier to troubleshoot than a one-line “it does not work”
-message.
-
-Include:
-
-- PotatoVoxel version and Gen1Recomp engine version.
-- Platform and device model, including RAM when known.
-- VOXEL mode and any settings you changed.
-- Whether the cache was **READY**, building, wiped, or failing.
-- Exact steps to reproduce the problem.
-- The **newest** block from `lua-error.log` (or `switch.log` on Switch), not an
-  old crash block.
-- A screenshot or short video for visual issues when possible.
-
-For cache and transition problems, mention the map or route and whether the
-problem happens during **PREBUILD CACHE**, while loading a map, or while moving
-between maps. You can also use **SEND LOGS** in **VOXEL SETTINGS** or the F8
-diagnostic shortcut when the log option is enabled.
+PotatoVoxel no longer gets fixes, so please don't open new bug reports here. If
+you have a problem with Papermon, [report it in the Papermon repository](https://github.com/Nexhas28/papermon/issues).
 
 Diagnostics are intended to contain technical session information only. They
 do not include your name, account, save data, or ROM files.
